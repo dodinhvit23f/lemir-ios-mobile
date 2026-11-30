@@ -1,0 +1,5 @@
+// "//" starts a comment in xcconfig files, hence the empty $() inside URLs.
+API_BASE_URL = https:/$()/api.petal-verse.com
+APP_BUNDLE_ID = com.lemirdefleur.app
+MARKETING_VERSION = 1.0.0
+CURRENT_PROJECT_VERSION = 1

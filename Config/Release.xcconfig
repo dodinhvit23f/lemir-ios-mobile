@@ -1,0 +1,5 @@
+#include "Base.xcconfig"
+// REQUIRED before release: the production auth server. The app refuses to start
+// without it.
+AUTH_BASE_URL =
+#include? "Local.xcconfig"

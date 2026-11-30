@@ -1,0 +1,4 @@
+// Copy to Local.xcconfig and adjust.
+// DEVELOPMENT_TEAM = ABCDE12345
+// APP_BUNDLE_ID = com.example.lemir
+// AUTH_BASE_URL = https:/$()/auth.example.com

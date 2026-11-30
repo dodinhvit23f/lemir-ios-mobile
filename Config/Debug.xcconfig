@@ -1,0 +1,6 @@
+#include "Base.xcconfig"
+// A locally running auth server. Works in the Simulator; on a device use your
+// Mac's LAN address in Local.xcconfig.
+AUTH_BASE_URL = http:/$()/localhost:8080
+// Personal overrides (team id, bundle id, URLs). Not committed.
+#include? "Local.xcconfig"
